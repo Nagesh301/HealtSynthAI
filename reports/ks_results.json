@@ -1,0 +1,32 @@
+{
+  "age": {
+    "ks_statistic": 0.11,
+    "p_value": 0.8041777686190089,
+    "similar": true
+  },
+  "sbp": {
+    "ks_statistic": 0.09,
+    "p_value": 0.9447897682773754,
+    "similar": true
+  },
+  "dbp": {
+    "ks_statistic": 0.08,
+    "p_value": 0.9808601521015735,
+    "similar": true
+  },
+  "glucose": {
+    "ks_statistic": 0.08,
+    "p_value": 0.9808601521015735,
+    "similar": true
+  },
+  "heart_rate": {
+    "ks_statistic": 0.18,
+    "p_value": 0.22219477832074744,
+    "similar": true
+  },
+  "length_of_stay": {
+    "ks_statistic": 0.09,
+    "p_value": 0.9447897682773754,
+    "similar": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "gender": {
+    "js_divergence": 0.043146069655417695,
+    "similar": true
+  },
+  "diagnosis": {
+    "js_divergence": 0.09138576838338247,
+    "similar": true
+  }
+}
